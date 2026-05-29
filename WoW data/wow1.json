@@ -1,0 +1,1421 @@
+{
+  "workouts": [
+    {
+      "id": "wow1-001",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "EMOM",
+        "rounds": 3
+      },
+      "parts": [
+        {
+          "name": "Part 1",
+          "protocol": {
+            "type": "EMOM",
+            "rounds": 3
+          },
+          "exercises": [
+            { "name": "SH Deadlift", "reps": 10, "side": "L" },
+            { "name": "SH Deadlift", "reps": 10, "side": "R" },
+            { "name": "Goblet Squat", "reps": 10 },
+            { "name": "DH Swing", "reps": 10 },
+            { "name": "Push Up", "reps": 10 }
+          ]
+        },
+        {
+          "name": "Part 2",
+          "protocol": {
+            "type": "EMOM",
+            "rounds": 3
+          },
+          "exercises": [
+            { "name": "SH Deadlift", "reps": 10, "side": "L" },
+            { "name": "SH Deadlift", "reps": 10, "side": "R" },
+            { "name": "Goblet Squat", "reps": 10 },
+            { "name": "DH Swing", "reps": 10 },
+            { "name": "Burpee", "reps": 5 }
+          ]
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Clean & Jerk", "duration": "1 min", "side": "per side" }
+        ]
+      }
+    },
+    {
+      "id": "wow1-002",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "EMOM",
+        "rounds": 6,
+        "notes": "Switch side every round"
+      },
+      "difficulty": "Advanced",
+      "parts": [
+        {
+          "name": "Workout",
+          "exercises": [
+            { "name": "Deadlift", "reps": 10 },
+            { "name": "Clean & Press", "reps": 5 },
+            { "name": "Row", "reps": 8 },
+            { "name": "Snatch", "reps": 8 },
+            { "name": "Goblet Squat", "reps": 6 }
+          ]
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Hand to Hand Swing", "duration": "2 mins" }
+        ]
+      }
+    },
+    {
+      "id": "wow1-003",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "CIRCUIT",
+        "workRestRatio": "1 min per exercise",
+        "rounds": 5
+      },
+      "difficulty": "Beginner",
+      "parts": [
+        {
+          "name": "Exercise",
+          "exercises": [
+            { "name": "Clean & Press", "side": "L" },
+            { "name": "Clean & Press", "side": "R" },
+            { "name": "Deadlift & Swing" },
+            { "name": "Bodyweight Squat" },
+            { "name": "Burpee" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wow1-004",
+      "title": "Workout of the Week",
+      "protocol": {
+        "type": "AMSAP",
+        "rounds": 2,
+        "duration": "6 min per round"
+      },
+      "difficulty": "Advanced",
+      "parts": [
+        {
+          "name": "Part 1",
+          "exercises": [
+            { "name": "Suitcase Deadlift", "reps": 10 },
+            { "name": "Rack Squat", "reps": 10 },
+            { "name": "Half Snatch", "reps": 10 },
+            { "name": "Switch Sides", "notes": "instruction" }
+          ]
+        },
+        {
+          "name": "Part 2",
+          "exercises": [
+            { "name": "Jerk", "reps": 10 },
+            { "name": "Row", "reps": 10 },
+            { "name": "Split Squat", "reps": 10 },
+            { "name": "Switch Sides", "notes": "instruction" }
+          ]
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Suitcase Carry", "duration": "2 min" }
+        ]
+      }
+    },
+    {
+      "id": "wow1-005",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "EMOM",
+        "rounds": 6
+      },
+      "parts": [
+        {
+          "name": "Main",
+          "exercises": [
+            { "name": "Half Snatch", "reps": 2, "side": "L" },
+            { "name": "Jerk", "reps": 1, "side": "L" },
+            { "name": "Clean and Jerk", "reps": 3, "side": "L" },
+            { "name": "Half Snatch", "reps": 2, "side": "R" },
+            { "name": "Jerk", "reps": 1, "side": "R" },
+            { "name": "Clean and Jerk", "reps": 3, "side": "R" },
+            { "name": "Half Snatch", "reps": 2, "equipment": "Two Bells" },
+            { "name": "Jerk", "reps": 1, "equipment": "Two Bells" },
+            { "name": "Clean and Jerk", "reps": 3, "equipment": "Two Bells" },
+            { "name": "Burpee", "reps": 10 },
+            { "name": "Clean and Thrust-Jerk", "reps": 2, "side": "per side" }
+          ]
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Suitcase Carry", "duration": "1 min", "side": "per side" }
+        ]
+      }
+    },
+    {
+      "id": "wow1-006",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "LADDER",
+        "rounds": 2,
+        "duration": "6 min per part"
+      },
+      "parts": [
+        {
+          "name": "Part 1",
+          "protocol": {
+            "type": "LADDER",
+            "rounds": 2,
+            "duration": "6 min"
+          },
+          "exercises": [
+            { "name": "Deadlift", "reps": 10 },
+            { "name": "Row", "reps": 9 },
+            { "name": "Clean", "reps": 8 },
+            { "name": "Switch sides", "notes": "instruction" }
+          ]
+        },
+        {
+          "name": "Part 2",
+          "protocol": {
+            "type": "LADDER",
+            "rounds": 2,
+            "duration": "6 min"
+          },
+          "exercises": [
+            { "name": "Push Press", "reps": 7 },
+            { "name": "Snatch", "reps": 6 },
+            { "name": "Push Up", "reps": 5 },
+            { "name": "Switch Sides", "notes": "instruction" }
+          ]
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Suitcase Carry", "duration": "1 min", "side": "per side" }
+        ]
+      }
+    },
+    {
+      "id": "wow1-007",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "INTERVAL",
+        "workRestRatio": "30/30",
+        "rounds": 5
+      },
+      "difficulty": "Pro",
+      "parts": [
+        {
+          "name": "Exercises Part 1",
+          "exercises": [
+            { "name": "COMPLEX: Swing + Clean & Jerk + Snatch", "reps": "1+1+1", "side": "L" },
+            { "name": "COMPLEX: Swing + Clean & Jerk + Snatch", "reps": "1+1+1", "side": "R" },
+            { "name": "COMPLEX: Swing + Clean & Jerk + Snatch", "reps": "1+1+1", "equipment": "Two Bells" }
+          ]
+        },
+        {
+          "name": "Exercises Part 2",
+          "exercises": [
+            { "name": "COMPLEX: Swing + Clean & Jerk + Snatch", "reps": "1+1+1", "side": "L" },
+            { "name": "COMPLEX: Swing + Clean & Jerk + Snatch", "reps": "1+1+1", "side": "R" },
+            { "name": "Burpee" }
+          ]
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Suitcase Walk", "duration": "1 min", "side": "per side" }
+        ]
+      }
+    },
+    {
+      "id": "wow1-008",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "INTERVAL",
+        "workRestRatio": "30/30",
+        "rounds": 6
+      },
+      "difficulty": "Advanced",
+      "equipment": "Double Kettlebells",
+      "parts": [
+        {
+          "name": "Exercises",
+          "exercises": [
+            { "name": "Alt. Press" },
+            { "name": "Alt. Split Squat" },
+            { "name": "Clean" },
+            { "name": "Gorilla Row" },
+            { "name": "Clean & Jerk" }
+          ]
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Burpee (You Go, I Go)", "duration": "2 min" }
+        ]
+      }
+    },
+    {
+      "id": "wow1-009",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "INTERVAL",
+        "workRestRatio": "45/45",
+        "rounds": 7
+      },
+      "difficulty": "Advanced",
+      "parts": [
+        {
+          "name": "Exercises",
+          "exercises": [
+            { "name": "COMPLEX: Thrust-Jerk + Long Cycle + Half Snatch", "reps": "1+1+1", "side": "L" },
+            { "name": "COMPLEX: Thrust-Jerk + Long Cycle + Half Snatch", "reps": "1+1+1", "side": "R" },
+            { "name": "COMPLEX: Thrust-Jerk + Long Cycle + Half Snatch", "reps": "1+1+1", "equipment": "Doubles" }
+          ]
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Farmer's Walk", "duration": "2 min" }
+        ]
+      }
+    },
+    {
+      "id": "wow1-010",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "AMSAP",
+        "rounds": 2,
+        "duration": "6 min per round"
+      },
+      "parts": [
+        {
+          "name": "Part 1",
+          "exercises": [
+            { "name": "Snatch", "reps": 10 },
+            { "name": "Jerk", "reps": 8 },
+            { "name": "Clean & Jerk", "reps": 6 },
+            { "name": "Switch Sides", "notes": "instruction" }
+          ]
+        },
+        {
+          "name": "Part 2",
+          "exercises": [
+            { "name": "H2H Swings", "reps": 20 },
+            { "name": "H2H Rows", "reps": 15 },
+            { "name": "Alt. Clean & Thrust", "reps": 10 },
+            { "name": "Switch Sides", "notes": "instruction" }
+          ]
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Farmer's Walk", "duration": "2 min" }
+        ]
+      }
+    },
+    {
+      "id": "wow1-011",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "AMSAP",
+        "rounds": 2,
+        "duration": "10 min per block"
+      },
+      "parts": [
+        {
+          "name": "Part 1: Skill Block 1",
+          "exercises": [
+            { "name": "2-Handed Deadlift", "reps": 10 },
+            { "name": "Rows", "reps": 10, "side": "per side" },
+            { "name": "Goblet Squat", "reps": 10 },
+            { "name": "Reverse Lunge", "reps": 10, "side": "per side" },
+            { "name": "Rest" }
+          ]
+        },
+        {
+          "name": "Part 2: Skill Block 2",
+          "exercises": [
+            { "name": "2-Handed Swing", "reps": 10 },
+            { "name": "H2H Swing", "reps": 10 },
+            { "name": "Clean", "reps": 10, "side": "per side" },
+            { "name": "Press", "reps": 10, "side": "per side", "notes": "5 strict & 5 push press" },
+            { "name": "Rest" }
+          ]
+        },
+        {
+          "name": "Part 3: Skill Block 3",
+          "exercises": [
+            { "name": "Snatch", "reps": 10, "side": "per side" },
+            { "name": "Jerk", "reps": 10, "side": "per side" },
+            { "name": "Windmill", "reps": 10, "side": "per side" },
+            { "name": "Rest" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wow1-012",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "INTERVAL",
+        "workRestRatio": "40/20",
+        "rounds": 4,
+        "notes": "1 minute rest in between rounds"
+      },
+      "parts": [
+        {
+          "name": "Exercises",
+          "exercises": [
+            { "name": "Deadlift", "side": "L" },
+            { "name": "Deadlift", "side": "R" },
+            { "name": "Clean & Press", "side": "L" },
+            { "name": "Clean & Press", "side": "R" },
+            { "name": "Row", "side": "L" },
+            { "name": "Row", "side": "R" },
+            { "name": "Goblet Squats" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wow1-013",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "EMOM",
+        "rounds": 10,
+        "notes": "All exercises below constitute 1 round. WOW goal: 10 rounds"
+      },
+      "parts": [
+        {
+          "name": "Minute 1",
+          "exercises": [
+            { "name": "Jerk", "reps": 4, "side": "L" },
+            { "name": "Clean", "reps": 3, "side": "L" },
+            { "name": "Thrust-Jerk", "reps": 2, "side": "L" }
+          ]
+        },
+        {
+          "name": "Minute 2",
+          "exercises": [
+            { "name": "Jerk", "reps": 4, "side": "R" },
+            { "name": "Clean", "reps": 3, "side": "R" },
+            { "name": "Thrust-Jerk", "reps": 2, "side": "R" }
+          ]
+        },
+        {
+          "name": "Minute 3",
+          "exercises": [
+            { "name": "Snatch", "reps": 8, "side": "L" },
+            { "name": "Snatch", "reps": 8, "side": "R" }
+          ]
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Farmer's Life", "duration": "2 min" }
+        ]
+      }
+    },
+    {
+      "id": "wow1-014",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "CIRCUIT",
+        "rounds": 4,
+        "workRestRatio": "1 min per exercise"
+      },
+      "parts": [
+        {
+          "name": "Exercises",
+          "exercises": [
+            { "name": "Single Leg Deadlift", "side": "per side" },
+            { "name": "Clean & Press", "side": "per side" },
+            { "name": "Thrust-Jerk", "side": "per side" },
+            { "name": "Rest", "duration": "1 min" }
+          ]
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Jerk", "duration": "2 min" }
+        ]
+      }
+    },
+    {
+      "id": "wow1-015",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "LADDER",
+        "notes": "4-3-2-1 reps. Then repeat."
+      },
+      "parts": [
+        {
+          "name": "Exercise",
+          "exercises": [
+            { "name": "Hang Row", "side": "L" },
+            { "name": "Jerk", "side": "L" },
+            { "name": "Half Snatch", "side": "L" },
+            { "name": "Hang Row", "side": "R" },
+            { "name": "Jerk", "side": "R" },
+            { "name": "Half Snatch", "side": "R" },
+            { "name": "Alt. Clean & Jerk" }
+          ]
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Suitcase Walk", "duration": "2 min" }
+        ]
+      }
+    },
+    {
+      "id": "wow1-016",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "EMOM",
+        "rounds": 5
+      },
+      "parts": [
+        {
+          "name": "Part 1",
+          "protocol": {
+            "type": "EMOM",
+            "rounds": 5
+          },
+          "exercises": [
+            { "name": "Clean", "reps": 5, "side": "per side" },
+            { "name": "Row", "reps": 8, "side": "per side" },
+            { "name": "Burpee", "reps": 8 }
+          ]
+        },
+        {
+          "name": "Part 2",
+          "protocol": {
+            "type": "EMOM",
+            "rounds": 5
+          },
+          "exercises": [
+            { "name": "Press", "reps": 5, "side": "per side" },
+            { "name": "Snatch", "reps": 8, "side": "per side" },
+            { "name": "Burpee", "reps": 8 }
+          ]
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Farmer's Walk", "duration": "2 min" }
+        ]
+      }
+    },
+    {
+      "id": "wow1-017",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "EMOM",
+        "rounds": 3
+      },
+      "parts": [
+        {
+          "name": "Part 1",
+          "protocol": {
+            "type": "EMOM",
+            "rounds": 3
+          },
+          "exercises": [
+            { "name": "SH Deadlift", "reps": 8, "side": "L" },
+            { "name": "Rack Squat", "reps": 8, "side": "L" },
+            { "name": "SH Deadlift", "reps": 8, "side": "R" },
+            { "name": "Rack Squat", "reps": 8, "side": "R" },
+            { "name": "H2H Swing", "reps": 20 }
+          ]
+        },
+        {
+          "name": "Part 2",
+          "protocol": {
+            "type": "EMOM",
+            "rounds": 3
+          },
+          "exercises": [
+            { "name": "Snatch", "reps": 8, "side": "L" },
+            { "name": "Jerk", "reps": 8, "side": "L" },
+            { "name": "Snatch", "reps": 8, "side": "R" },
+            { "name": "Jerk", "reps": 8, "side": "R" },
+            { "name": "H2H Swing", "reps": 20 }
+          ]
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Clean & Jerk", "duration": "1 min", "side": "per side" }
+        ]
+      }
+    },
+    {
+      "id": "wow1-018",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "CIRCUIT",
+        "rounds": 4
+      },
+      "parts": [
+        {
+          "name": "Main",
+          "exercises": [
+            { "name": "Clean", "duration": "1 min per side" },
+            { "name": "Jerk", "duration": "2 min", "notes": "1 min per side" },
+            { "name": "Goblet Squat", "duration": "2 min" },
+            { "name": "Rest", "duration": "1 min" }
+          ]
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Farmer's Life", "duration": "2 min" }
+        ]
+      }
+    },
+    {
+      "id": "wow1-019",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "AMRAP",
+        "duration": "6 min per part"
+      },
+      "parts": [
+        {
+          "name": "Part 1",
+          "protocol": { "type": "AMRAP", "duration": "6 min", "rounds": 1 },
+          "exercises": [
+            { "name": "Deadlift", "reps": 1 },
+            { "name": "Row", "reps": 1 },
+            { "name": "Clean", "reps": 1 },
+            { "name": "Jerk", "reps": 1 }
+          ],
+          "notes": "Singles first, then doubles"
+        },
+        {
+          "name": "Part 2",
+          "protocol": { "type": "AMRAP", "duration": "6 min", "rounds": 1 },
+          "exercises": [
+            { "name": "Deadlift", "reps": 2 },
+            { "name": "Row", "reps": 2 },
+            { "name": "Clean", "reps": 2 },
+            { "name": "Jerk", "reps": 2 }
+          ],
+          "notes": "Singles first, then doubles"
+        },
+        {
+          "name": "Part 3",
+          "protocol": { "type": "AMRAP", "duration": "6 min", "rounds": 1 },
+          "exercises": [
+            { "name": "Deadlift", "reps": 3 },
+            { "name": "Row", "reps": 3 },
+            { "name": "Clean", "reps": 3 },
+            { "name": "Jerk", "reps": 3 }
+          ],
+          "notes": "Singles first, then doubles"
+        },
+        {
+          "name": "Part 4",
+          "protocol": { "type": "AMRAP", "duration": "6 min", "rounds": 1 },
+          "exercises": [
+            { "name": "Deadlift", "reps": 4 },
+            { "name": "Row", "reps": 4 },
+            { "name": "Clean", "reps": 4 },
+            { "name": "Jerk", "reps": 4 }
+          ],
+          "notes": "Singles first, then doubles"
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Farmer's Life", "duration": "2 min" }
+        ]
+      }
+    },
+    {
+      "id": "wow1-020",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "CIRCUIT",
+        "rounds": 2,
+        "workRestRatio": "1 min per exercise"
+      },
+      "parts": [
+        {
+          "name": "Part 1",
+          "exercises": [
+            { "name": "Press", "side": "per side" },
+            { "name": "Split Squat", "side": "per side" },
+            { "name": "Windmill", "side": "per side" }
+          ]
+        },
+        {
+          "name": "Part 2",
+          "exercises": [
+            { "name": "H2H Swing" },
+            { "name": "Jerk" },
+            { "name": "Half Snatch" }
+          ]
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Team Squats", "duration": "2 min" }
+        ]
+      }
+    },
+    {
+      "id": "wow1-021",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "AMSAP",
+        "duration": "6 min",
+        "rounds": 2
+      },
+      "parts": [
+        {
+          "name": "Part 1",
+          "exercises": [
+            { "name": "H2H Deadlift", "reps": 10 },
+            { "name": "Clean & Press", "reps": 10, "side": "per side" },
+            { "name": "Goblet Squat", "reps": 10 }
+          ]
+        },
+        {
+          "name": "Part 2",
+          "exercises": [
+            { "name": "SH Swing", "reps": 10 },
+            { "name": "Clean", "reps": 10 },
+            { "name": "Snatch", "reps": 10 },
+            { "name": "Switch sides", "notes": "instruction" }
+          ]
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Farmer's Walk", "duration": "2 min" }
+        ]
+      }
+    },
+    {
+      "id": "wow1-022",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "FOR REPS",
+        "duration": "10 min per part"
+      },
+      "parts": [
+        {
+          "name": "Part 1",
+          "exercises": [
+            { "name": "DBL Clean & Jerk", "reps": 10 },
+            { "name": "Farmer's Walk", "reps": "100M" }
+          ],
+          "notes": "Reduce reps to 8-6-4 per set."
+        },
+        {
+          "name": "Part 2",
+          "exercises": [
+            { "name": "Clean", "reps": 10, "side": "per side" },
+            { "name": "Jerk", "reps": 10, "side": "per side" },
+            { "name": "Suitcase Walk", "reps": "100M", "side": "per side" }
+          ]
+        },
+        {
+          "name": "Part 3",
+          "exercises": [
+            { "name": "Renegade Row", "reps": 10 },
+            { "name": "Handle Push Up (Deficit)", "reps": 10 },
+            { "name": "Farmer's Walk", "reps": "100M" }
+          ],
+          "notes": "Reduce reps to 8-6-4 per set."
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Snatch", "duration": "1 min", "side": "per side" }
+        ]
+      }
+    },
+    {
+      "id": "wow1-023",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "INTERVAL",
+        "workRestRatio": "40/20",
+        "rounds": 4
+      },
+      "parts": [
+        {
+          "name": "Exercises",
+          "exercises": [
+            { "name": "Bodyweight Squat" },
+            { "name": "Push Up" },
+            { "name": "Burpee" },
+            { "name": "H2H Swing" },
+            { "name": "Clean & Jerk", "side": "L" },
+            { "name": "Clean & Jerk", "side": "R" }
+          ]
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Farmer's Life", "duration": "2 min" }
+        ]
+      }
+    },
+    {
+      "id": "wow1-024",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "CIRCUIT",
+        "workRestRatio": "1 min per exercise",
+        "rounds": 2
+      },
+      "parts": [
+        {
+          "name": "Part 1",
+          "exercises": [
+            { "name": "Hang Clean", "side": "per side" },
+            { "name": "Hang Clean & Squat", "side": "per side" },
+            { "name": "Hang Clean & Jerk", "side": "per side" }
+          ]
+        },
+        {
+          "name": "Part 2",
+          "exercises": [
+            { "name": "Hang Clean", "side": "per side" },
+            { "name": "Hang Clean & Squat", "side": "per side" },
+            { "name": "Hang Clean & Thrust-Jerk", "side": "per side" }
+          ]
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Farmer's Walk", "duration": "2 min" }
+        ]
+      }
+    },
+    {
+      "id": "wow1-025",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "AMSAP",
+        "duration": "6 min",
+        "rounds": 2
+      },
+      "parts": [
+        {
+          "name": "Part 1",
+          "exercises": [
+            { "name": "Clean & Jerk", "reps": 3, "side": "per side" },
+            { "name": "Jerk", "reps": 3, "side": "per side" },
+            { "name": "Snatch", "reps": 3, "side": "per side" }
+          ]
+        },
+        {
+          "name": "Part 2",
+          "equipment": "Double Kettlebells",
+          "exercises": [
+            { "name": "Double Clean & Jerk (Long Cycle)" },
+            { "name": "Double Jerk" },
+            { "name": "Double Half Snatch" }
+          ]
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Farmer's Walk", "duration": "2 min" }
+        ]
+      }
+    },
+    {
+      "id": "wow1-026",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "AMSAP",
+        "duration": "31 min"
+      },
+      "difficulty": "Pro",
+      "equipment": "Single & Double Kettlebells",
+      "parts": [
+        {
+          "name": "Part 1",
+          "protocol": { "type": "AMSAP", "duration": "6 min", "rounds": 2 },
+          "exercises": [
+            { "name": "Reverse Lunge", "reps": 3, "side": "per side" },
+            { "name": "Rack Squat", "reps": 3, "side": "per side" },
+            { "name": "Press", "reps": 3, "side": "per side" }
+          ]
+        },
+        {
+          "name": "Part 2",
+          "protocol": { "type": "AMSAP", "duration": "6 min", "rounds": 2 },
+          "equipment": "Double Kettlebells",
+          "exercises": [
+            { "name": "Double Reverse Lunge", "reps": 3, "side": "per side" },
+            { "name": "Double Front Squat", "reps": 3 },
+            { "name": "Double Press", "reps": 3 }
+          ]
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Farmer's Walk", "duration": "2 min" }
+        ]
+      }
+    },
+    {
+      "id": "wow1-027",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "LADDER + INTERVAL"
+      },
+      "parts": [
+        {
+          "name": "Part 1",
+          "protocol": { "type": "LADDER AMSAP", "rounds": 2, "duration": "6 min per round" },
+          "exercises": [
+            { "name": "SH Deadlift", "reps": 5 },
+            { "name": "SH Swing", "reps": 4 },
+            { "name": "Clean", "reps": 3 },
+            { "name": "Press", "reps": 2 },
+            { "name": "Thruster", "reps": 1 },
+            { "name": "Switch sides", "notes": "instruction" }
+          ]
+        },
+        {
+          "name": "Part 2",
+          "protocol": { "type": "INTERVAL", "workRestRatio": "40/20", "rounds": 3 },
+          "exercises": [
+            { "name": "2-Hand Deadlift" },
+            { "name": "2-Hand Swing" },
+            { "name": "2-Hand Clean" },
+            { "name": "2-Hand Press" },
+            { "name": "2-Hand Thruster" }
+          ]
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Farmer's Walk", "duration": "2 min" }
+        ]
+      }
+    },
+    {
+      "id": "wow1-028",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "AMSAP",
+        "duration": "12 min per round",
+        "rounds": 1
+      },
+      "parts": [
+        {
+          "name": "Part 1",
+          "exercises": [
+            { "name": "Double Deadlift", "reps": 10 },
+            { "name": "H2H Swing", "reps": 20 },
+            { "name": "Push-Up", "reps": 10 },
+            { "name": "H2H Swing", "reps": 20 },
+            { "name": "Reverse Lunge", "reps": 10, "side": "per side" },
+            { "name": "H2H Swing", "reps": 20 }
+          ]
+        },
+        {
+          "name": "Part 2",
+          "exercises": [
+            { "name": "Double Deadlift", "reps": 5 },
+            { "name": "Clean", "reps": 5, "side": "per side" },
+            { "name": "Push-Up", "reps": 5 },
+            { "name": "Clean", "reps": 5, "side": "per side" },
+            { "name": "Reverse Lunge", "reps": 5, "side": "per side" },
+            { "name": "Clean", "reps": 5, "side": "per side" }
+          ]
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Suitcase Walk", "duration": "1 min", "side": "per side" }
+        ]
+      }
+    },
+    {
+      "id": "wow1-029",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "INTERVAL",
+        "workRestRatio": "40/20",
+        "rounds": 2
+      },
+      "parts": [
+        {
+          "name": "Part 1",
+          "exercises": [
+            { "name": "Double Deadlift" },
+            { "name": "Farmer's Walk" },
+            { "name": "Push Up" },
+            { "name": "Farmer's Walk" },
+            { "name": "Gorilla Row" },
+            { "name": "Farmer's Walk" }
+          ]
+        },
+        {
+          "name": "Part 2",
+          "exercises": [
+            { "name": "Suitcase Deadlift", "side": "L" },
+            { "name": "Suitcase Deadlift", "side": "R" },
+            { "name": "Swing", "side": "L" },
+            { "name": "Swing", "side": "R" },
+            { "name": "Half Snatch", "side": "L" },
+            { "name": "Half Snatch", "side": "R" }
+          ]
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Clean & Jerk", "duration": "1 min", "side": "per side" }
+        ]
+      }
+    },
+    {
+      "id": "wow1-030",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "CIRCUIT",
+        "workRestRatio": "1 min per exercise",
+        "rounds": 2
+      },
+      "parts": [
+        {
+          "name": "Part 1",
+          "exercises": [
+            { "name": "Row", "side": "per side" },
+            { "name": "Press", "side": "per side" },
+            { "name": "Thruster", "side": "per side" }
+          ]
+        },
+        {
+          "name": "Part 2",
+          "exercises": [
+            { "name": "Split Squat", "side": "per side" },
+            { "name": "One-Arm Swing", "side": "per side" },
+            { "name": "Clean & Jerk", "side": "per side" }
+          ]
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Farmer's Walk", "duration": "2 min" }
+        ]
+      }
+    },
+    {
+      "id": "wow1-031",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "LADDER",
+        "rounds": 3,
+        "notes": "Start with 6 reps, ladder down to 1, then up to 6, then down again"
+      },
+      "parts": [
+        {
+          "name": "LADDER",
+          "exercises": [
+            { "name": "SH Swing" },
+            { "name": "Clean" },
+            { "name": "Jerk" },
+            { "name": "Snatch" }
+          ]
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Suitcase Walk", "reps": "100M", "side": "per side" }
+        ]
+      }
+    },
+    {
+      "id": "wow1-032",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "EMOM",
+        "rounds": 5
+      },
+      "parts": [
+        {
+          "name": "Part 1",
+          "exercises": [
+            { "name": "H2H Cleans", "reps": 10 },
+            { "name": "H2H Swings", "reps": 15 },
+            { "name": "Jump Squats", "reps": 15 }
+          ]
+        },
+        {
+          "name": "Part 2",
+          "exercises": [
+            { "name": "Deadlift", "reps": 10 },
+            { "name": "Row", "reps": 10, "side": "per side" },
+            { "name": "Push Ups", "reps": 10 }
+          ]
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Suitcase Walk", "duration": "1 min", "side": "per side" }
+        ]
+      }
+    },
+    {
+      "id": "wow1-033",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "LADDER + EMOM",
+        "notes": "Descending and ascending ladder from 7 to 1 and back"
+      },
+      "parts": [
+        {
+          "name": "Part 1",
+          "protocol": { "type": "EMOM", "rounds": 5 },
+          "exercises": [
+            { "name": "SH Deadlift", "reps": 7, "side": "per side" },
+            { "name": "SH Row", "reps": 7, "side": "per side" },
+            { "name": "Bodyweight Squat", "reps": 7 },
+            { "name": "Press", "reps": 7, "side": "per side" }
+          ]
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Farmer's Walk", "duration": "2 min" }
+        ]
+      }
+    },
+    {
+      "id": "wow1-034",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "CIRCUIT",
+        "rounds": 3,
+        "notes": "Rest 1 min between rounds"
+      },
+      "parts": [
+        {
+          "name": "Part 1: Traditional",
+          "exercises": [
+            { "name": "Deadlift", "reps": 10 },
+            { "name": "Row", "reps": 10, "side": "per side" },
+            { "name": "Reverse Lunge", "reps": 10, "side": "per side" },
+            { "name": "Goblet Squat", "reps": 10 },
+            { "name": "Press", "reps": 10, "side": "per side" },
+            { "name": "H2H Swing", "reps": 10 },
+            { "name": "Clean", "reps": 10, "side": "per side" },
+            { "name": "Snatch", "reps": 10, "side": "per side" },
+            { "name": "Jerk", "reps": 10, "side": "per side" },
+            { "name": "Windmill", "reps": 10, "side": "per side" }
+          ]
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Farmer's Walk", "duration": "2 min" }
+        ]
+      }
+    },
+    {
+      "id": "wow1-035",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "AMSAP + EMOM"
+      },
+      "parts": [
+        {
+          "name": "Part 1",
+          "protocol": { "type": "AMSAP", "duration": "15 min" },
+          "equipment": "Double Kettlebells",
+          "exercises": [
+            { "name": "Double Jerk", "reps": 6 },
+            { "name": "Double Half Snatch", "reps": 6 },
+            { "name": "Double Thrust-Jerk", "reps": 6 },
+            { "name": "Renegade Row", "reps": 6 }
+          ]
+        },
+        {
+          "name": "Part 2",
+          "protocol": { "type": "EMOM", "duration": "15 min", "rounds": 5 },
+          "exercises": [
+            { "name": "Jerk", "reps": 3, "side": "per side" },
+            { "name": "Half Snatch", "reps": 3, "side": "per side" },
+            { "name": "Thrust-Jerk", "reps": 3, "side": "per side" }
+          ]
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "H2H Swing", "duration": "2 min" }
+        ]
+      }
+    },
+    {
+      "id": "wow1-036",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "LADDER + INTERVAL"
+      },
+      "parts": [
+        {
+          "name": "Part 1: Strength Ladder",
+          "protocol": { "duration": "15 min" },
+          "exercises": [
+            { "name": "Double Deadlift / Double Jerk", "reps": "10/2" },
+            { "name": "Double Deadlift / Double Jerk", "reps": "8/4" },
+            { "name": "Double Deadlift / Double Jerk", "reps": "6/6" },
+            { "name": "Double Deadlift / Double Jerk", "reps": "4/8" },
+            { "name": "Double Deadlift / Double Jerk", "reps": "2/10" }
+          ]
+        },
+        {
+          "name": "Part 2: Stamina Intervals",
+          "protocol": { "type": "INTERVAL", "workRestRatio": "30/15", "duration": "15 min" },
+          "exercises": [
+            { "name": "Single-Hand Swing" },
+            { "name": "Clean" },
+            { "name": "Half Snatch" },
+            { "name": "Burpee" }
+          ],
+          "notes": "Repeat all four exercises for multiple rounds in 15 minutes."
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Suitcase Deadlift", "duration": "1 min", "side": "per side" }
+        ]
+      }
+    },
+    {
+      "id": "wow1-037",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "AMSAP + EMOM"
+      },
+      "parts": [
+        {
+          "name": "Part 1",
+          "protocol": { "type": "AMSAP", "duration": "15 min" },
+          "equipment": "Double Kettlebells",
+          "exercises": [
+            { "name": "Double Kettlebell Front Squats", "reps": 6 },
+            { "name": "Renegade Rows", "reps": 8, "side": "per side" },
+            { "name": "Suitcase Deadlifts", "reps": 10 }
+          ]
+        },
+        {
+          "name": "Part 2",
+          "protocol": { "type": "EMOM", "rounds": 5 },
+          "exercises": [
+            { "name": "DH Swings", "reps": 10 },
+            { "name": "Power Cleans", "reps": 10 },
+            { "name": "Burpees", "reps": 5 }
+          ]
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Suitcase Deadlift", "duration": "1 min", "side": "per side" }
+        ]
+      }
+    },
+    {
+      "id": "wow1-038",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "INTERVAL",
+        "workRestRatio": "40/20",
+        "rounds": 4
+      },
+      "parts": [
+        {
+          "name": "Exercise",
+          "exercises": [
+            { "name": "Clean", "side": "L" },
+            { "name": "Clean", "side": "R" },
+            { "name": "Strict Press", "side": "L" },
+            { "name": "Strict Press", "side": "R" },
+            { "name": "Windmill", "side": "L" },
+            { "name": "Windmill", "side": "R" },
+            { "name": "Swing & Squat" }
+          ]
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Clean & Jerk", "duration": "1 min", "side": "per side" }
+        ]
+      }
+    },
+    {
+      "id": "wow1-039",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "CIRCUIT",
+        "workRestRatio": "1 min per exercise",
+        "rounds": 4
+      },
+      "parts": [
+        {
+          "name": "Exercise",
+          "exercises": [
+            { "name": "SH Deadlift", "side": "L" },
+            { "name": "SH Deadlift", "side": "R" },
+            { "name": "Half Snatch", "side": "L" },
+            { "name": "Half Snatch", "side": "R" },
+            { "name": "Bodyweight Squat" },
+            { "name": "Burpee" }
+          ]
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Alt. Suitcase Walk", "duration": "1 min" },
+          { "name": "Wipers", "duration": "1 min" }
+        ]
+      }
+    },
+    {
+      "id": "wow1-040",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "AMSAP + EMOM"
+      },
+      "parts": [
+        {
+          "name": "Part 1",
+          "protocol": { "type": "AMSAP", "duration": "15 min" },
+          "exercises": [
+            { "name": "Clean", "reps": 5, "side": "per side" },
+            { "name": "Clean & Jerk", "reps": 5, "side": "per side" },
+            { "name": "Half Snatch", "reps": 5, "side": "per side" }
+          ]
+        },
+        {
+          "name": "Part 2",
+          "protocol": { "type": "EMOM", "rounds": 5 },
+          "exercises": [
+            { "name": "Swing + Goblet Squat", "reps": "5+5" },
+            { "name": "Goblet Squat + Swing", "reps": "5+5" },
+            { "name": "Swing + Goblet Squat COMBO", "reps": 5 }
+          ]
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Suitcase Walk", "duration": "2 min" }
+        ]
+      }
+    },
+    {
+      "id": "wow1-041",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "LADDER + EMOM"
+      },
+      "parts": [
+        {
+          "name": "Part 1",
+          "protocol": { "type": "LADDER", "duration": "15 min", "notes": "4-3-2-1 reps. Then repeat." },
+          "exercises": [
+            { "name": "Renegade Row" },
+            { "name": "Clean" },
+            { "name": "Jerk" }
+          ]
+        },
+        {
+          "name": "Part 2",
+          "protocol": { "type": "EMOM", "rounds": 5 },
+          "exercises": [
+            { "name": "H2H Swing", "reps": 15 },
+            { "name": "Half Snatch", "reps": 10, "side": "L" },
+            { "name": "Half Snatch", "reps": 10, "side": "R" }
+          ]
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Suitcase Walk", "duration": "2 min" }
+        ]
+      }
+    },
+    {
+      "id": "wow1-042",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "AMSAP"
+      },
+      "parts": [
+        {
+          "name": "Part 1",
+          "protocol": { "type": "AMSAP", "duration": "15 min" },
+          "exercises": [
+            { "name": "Split Squat", "reps": 8, "side": "per side" },
+            { "name": "Clean & Press", "reps": 8, "side": "per side" },
+            { "name": "Split Stance Row", "reps": 8, "side": "per side" }
+          ]
+        },
+        {
+          "name": "Part 2",
+          "protocol": { "type": "AMRAP", "duration": "15 min" },
+          "exercises": [
+            { "name": "Deadlift", "reps": 5, "side": "per side" },
+            { "name": "Swing", "reps": 5, "side": "per side" },
+            { "name": "Snatch", "reps": 5, "side": "per side" },
+            { "name": "Burpee", "reps": 1 }
+          ]
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Suitcase Walk", "duration": "2 min" }
+        ]
+      }
+    },
+    {
+      "id": "wow1-043",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "CIRCUIT",
+        "rounds": 4,
+        "workRestRatio": "1 min per exercise",
+        "notes": "Switch sides every round"
+      },
+      "parts": [
+        {
+          "name": "Exercise",
+          "exercises": [
+            { "name": "Suitcase Walk" },
+            { "name": "Clean & Press" },
+            { "name": "Suitcase Walk" },
+            { "name": "Snatch" },
+            { "name": "Suitcase Walk" },
+            { "name": "SH Swing" },
+            { "name": "Rest" }
+          ]
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Biathlon Burpee Combo", "duration": "5 min", "notes": "10 Jerks, 10 Snatches, 10 Burpees" }
+        ]
+      }
+    }
+  ]
+}

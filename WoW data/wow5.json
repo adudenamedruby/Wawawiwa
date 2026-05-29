@@ -1,0 +1,1052 @@
+{
+  "workouts": [
+    {
+      "id": "wow5-001",
+      "title": "WORKOUT DETAILS",
+      "protocol": {
+        "type": "AMSAP + CIRCUIT"
+      },
+      "parts": [
+        {
+          "name": "Phase I - Strength & Muscle",
+          "protocol": { "type": "AMSAP", "duration": "6 min per round", "rounds": 2 },
+          "exercises": [
+            { "name": "Push Up", "reps": 5 },
+            { "name": "Hang Deadlift", "reps": 5 },
+            { "name": "Clean", "reps": 5 },
+            { "name": "Jerk", "reps": 5 }
+          ],
+          "notes": "All exercises unbroken"
+        },
+        {
+          "name": "Phase II - Hybrid Endurance",
+          "protocol": { "type": "CIRCUIT", "workRestRatio": "2 min per exercise", "rounds": 2 },
+          "exercises": [
+            { "name": "H2H Swing" },
+            { "name": "Row" },
+            { "name": "Half Snatch" }
+          ],
+          "notes": "Split volume equally between both sides"
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Suitcase Walk", "notes": "Split volume equally between both sides" }
+        ]
+      }
+    },
+    {
+      "id": "wow5-002",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "INTERVAL",
+        "workRestRatio": "40/20",
+        "rounds": 4,
+        "notes": "1 min rest after each round"
+      },
+      "parts": [
+        {
+          "name": "Exercises",
+          "exercises": [
+            { "name": "H2H Swing" },
+            { "name": "Clean & Jerk", "side": "L/R" },
+            { "name": "Snatch", "side": "L/R" },
+            { "name": "Burpee" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wow5-003",
+      "title": "WORKOUT DETAILS",
+      "name": "Burpee Challenge",
+      "protocol": {
+        "type": "FOR REPS",
+        "rounds": 1
+      },
+      "parts": [
+        {
+          "name": "Phase I",
+          "exercises": [
+            { "name": "Farmer's Burpee", "reps": 20, "notes": "2-Pump Burpee, 1 Farmer's Walk" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wow5-004",
+      "title": "WORKOUT DETAILS",
+      "name": "Burpee Challenge",
+      "protocol": {
+        "type": "FOR REPS",
+        "rounds": 1
+      },
+      "parts": [
+        {
+          "name": "Phase I",
+          "exercises": [
+            { "name": "2-Pump Burpee + H2H Half Snatch", "reps": 25 },
+            { "name": "1-Pump Burpee + Squat" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wow5-005",
+      "title": "WORKOUT DETAILS",
+      "protocol": {
+        "type": "AMSAP + CIRCUIT"
+      },
+      "parts": [
+        {
+          "name": "AMSAP",
+          "protocol": { "type": "AMSAP", "duration": "6 min", "rounds": 2 },
+          "exercises": [
+            { "name": "SH Swing", "reps": 6 },
+            { "name": "Clean", "reps": 6 },
+            { "name": "Rack Squat", "reps": 6 },
+            { "name": "Jerk", "reps": 6 },
+            { "name": "OH Squat", "reps": 6 }
+          ]
+        },
+        {
+          "name": "Circuit",
+          "protocol": { "type": "CIRCUIT", "workRestRatio": "2 min per exercise", "rounds": 2 },
+          "exercises": [
+            { "name": "2-Pump Burpee & Deadlift" },
+            { "name": "2-Pump Burpee & Swing" },
+            { "name": "Half Snatch" }
+          ]
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Suitcase Walk" }
+        ]
+      }
+    },
+    {
+      "id": "wow5-006",
+      "title": "WORKOUT DETAILS",
+      "protocol": {
+        "type": "LADDER",
+        "notes": "10 Swing, 1 Burpee down to 1 Swing, 10 Burpee"
+      },
+      "parts": [
+        {
+          "name": "Exercises",
+          "exercises": [
+            { "name": "Swing", "reps": "10-9-8-7-6-5-4-3-2-1" },
+            { "name": "1-Pump Burpee", "reps": "1-2-3-4-5-6-7-8-9-10" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wow5-007",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "CIRCUIT",
+        "workRestRatio": "2 min per exercise",
+        "rounds": 4,
+        "notes": "All exercises unbroken"
+      },
+      "parts": [
+        {
+          "name": "Workout A",
+          "exercises": [
+            { "name": "Half Snatch X Press" },
+            { "name": "Swing X Squat" },
+            { "name": "Bell Reach Push Up" }
+          ]
+        },
+        {
+          "name": "Workout B",
+          "exercises": [
+            { "name": "SH Deadlift" },
+            { "name": "Alt. Clean" },
+            { "name": "Half Snatch X OH Squat" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wow5-008",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "CIRCUIT",
+        "workRestRatio": "2 min per exercise",
+        "rounds": 4,
+        "notes": "All exercises unbroken"
+      },
+      "parts": [
+        {
+          "name": "Workout A",
+          "exercises": [
+            { "name": "Push Up X Deadlift", "reps": "8 X 8" },
+            { "name": "Row X Jerk", "reps": "8 X 8" },
+            { "name": "Squat X Clean", "reps": "5 X 5" }
+          ]
+        },
+        {
+          "name": "Workout B",
+          "exercises": [
+            { "name": "H2H Swing" },
+            { "name": "Clean & Press", "duration": "1 min", "side": "per side" },
+            { "name": "Half Snatch", "duration": "1 min", "side": "per side" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wow5-009",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "CIRCUIT",
+        "workRestRatio": "2 min per exercise",
+        "rounds": 4,
+        "notes": "All exercises unbroken"
+      },
+      "parts": [
+        {
+          "name": "Workout A",
+          "exercises": [
+            { "name": "Alt. Clean & Press" },
+            { "name": "Squat & Swing", "reps": "5 & 5" },
+            { "name": "Snatch", "duration": "1 min", "side": "per side" }
+          ]
+        },
+        {
+          "name": "Workout B",
+          "exercises": [
+            { "name": "Curtsy Lunge" },
+            { "name": "Reverse Crunch & Push Up", "reps": "5 & 5" },
+            { "name": "Push Press", "reps": 5, "side": "per side" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wow5-010",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "CIRCUIT",
+        "workRestRatio": "2 min per exercise",
+        "rounds": 4,
+        "notes": "All exercises unbroken"
+      },
+      "parts": [
+        {
+          "name": "Workout A",
+          "exercises": [
+            { "name": "Elevated Push-Up" },
+            { "name": "Jerk" },
+            { "name": "Clean & Squat" }
+          ]
+        },
+        {
+          "name": "Workout B",
+          "exercises": [
+            { "name": "Squat Variation" },
+            { "name": "Windmill" },
+            { "name": "Clean & Jerk" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wow5-011",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "CIRCUIT",
+        "workRestRatio": "2 min",
+        "rounds": 1
+      },
+      "duration": "9 min",
+      "warmup": [
+        { "name": "Dynamic Warm Up", "duration": "60 sec" }
+      ],
+      "parts": [
+        {
+          "name": "Exercises",
+          "exercises": [
+            { "name": "Kettlebell Hand To Hand Deadlift" },
+            { "name": "Kettlebell Double Handed Press" },
+            { "name": "Kettlebell Goblet Squat" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wow5-012",
+      "title": "WORKOUT A & B",
+      "protocol": {
+        "type": "CIRCUIT",
+        "workRestRatio": "2 min per exercise",
+        "rounds": 4,
+        "notes": "All exercises unbroken"
+      },
+      "parts": [
+        {
+          "name": "Workout A",
+          "exercises": [
+            { "name": "OLY Combo (Clean, Squat & Split Jerk)" },
+            { "name": "Half Snatch" },
+            { "name": "Upright Swing" }
+          ]
+        },
+        {
+          "name": "Workout B",
+          "exercises": [
+            { "name": "Deadlift" },
+            { "name": "Kneeling Press" },
+            { "name": "H2H Swing" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wow5-013",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "CIRCUIT",
+        "workRestRatio": "2 min per exercise",
+        "rounds": 4,
+        "notes": "All exercises unbroken"
+      },
+      "parts": [
+        {
+          "name": "Workout A",
+          "exercises": [
+            { "name": "Double Deadlift X Handle Push Up", "reps": "5 X 10" },
+            { "name": "Gorilla Row" },
+            { "name": "Hardstyle Swing X Diamond Push Up" }
+          ]
+        },
+        {
+          "name": "Workout B",
+          "exercises": [
+            { "name": "Pullover X Chest Press", "reps": "10 X 10" },
+            { "name": "Turkish Get Up" },
+            { "name": "Jerk" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wow5-014",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "CIRCUIT",
+        "workRestRatio": "2 min per exercise",
+        "rounds": 4,
+        "notes": "All exercises unbroken"
+      },
+      "parts": [
+        {
+          "name": "Workout A",
+          "exercises": [
+            { "name": "Snatch", "duration": "2 min", "side": "L" },
+            { "name": "Snatch", "duration": "2 min", "side": "R" },
+            { "name": "Jerk" }
+          ]
+        },
+        {
+          "name": "Workout B",
+          "exercises": [
+            { "name": "Reverse Lunge" },
+            { "name": "Snatch" },
+            { "name": "Thruster" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wow5-015",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "CIRCUIT",
+        "workRestRatio": "2 min per exercise",
+        "rounds": 4,
+        "notes": "All exercises unbroken"
+      },
+      "parts": [
+        {
+          "name": "Workout A",
+          "exercises": [
+            { "name": "360 Clean" },
+            { "name": "Snatch X OH Squat", "duration": "1 min", "side": "per side" },
+            { "name": "Push Up X Jerk", "reps": "10 X 5", "side": "per side" }
+          ]
+        },
+        {
+          "name": "Workout B",
+          "exercises": [
+            { "name": "Row, Deadlift & Power Clean (Pull Combo)", "duration": "1 min", "side": "per side" },
+            { "name": "Strict Press", "duration": "1 min", "side": "per side" },
+            { "name": "Double Windmill - High & Low", "duration": "1 min", "side": "per side" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wow5-016",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "EMOM",
+        "workRestRatio": "30 sec",
+        "rounds": 10
+      },
+      "duration": "20 min",
+      "parts": [
+        {
+          "name": "Exercises",
+          "notes": "Adding 2 Reps (Swing & Burpee) and 1 Rep (Goblet Squat & Burpee) per round. Final round ending at 20 x Swing & Push Up & 10 Goblet Squat & Burpee",
+          "exercises": [
+            { "name": "Kettlebell Hybrid Hand To Hand Swing", "reps": 2 },
+            { "name": "Push Up", "reps": 2 },
+            { "name": "Kettlebell Goblet Squat", "reps": 1 },
+            { "name": "Burpee", "reps": 1 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wow5-017",
+      "title": "Workout & Action Steps",
+      "protocol": {
+        "type": "CIRCUIT",
+        "workRestRatio": "2 min",
+        "rounds": 4
+      },
+      "duration": "40 min",
+      "warmup": [
+        { "name": "Mobility Warm Up", "duration": "5 min" },
+        { "name": "Dynamic Warm Up", "duration": "1 min" }
+      ],
+      "parts": [
+        {
+          "name": "Exercises",
+          "exercises": [
+            { "name": "Kettlebell Swing" },
+            { "name": "Kettlebell Clean & Jerk" },
+            { "name": "Kettlebell Snatch" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wow5-018",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "CIRCUIT",
+        "workRestRatio": "2 min",
+        "rounds": 3,
+        "notes": "60 Seconds Break After Every Round"
+      },
+      "warmup": [
+        { "name": "Jumping Jacks", "duration": "60 sec" }
+      ],
+      "parts": [
+        {
+          "name": "Exercises",
+          "exercises": [
+            { "name": "Kettlebell Alt. Deadlift" },
+            { "name": "Kettlebell Clean & Press" },
+            { "name": "Kettlebell Snatch" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wow5-019",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "CIRCUIT",
+        "workRestRatio": "2 min",
+        "rounds": 3,
+        "notes": "60 Seconds Break after every round"
+      },
+      "warmup": [
+        { "name": "Jumping Jacks", "duration": "60 sec" }
+      ],
+      "parts": [
+        {
+          "name": "Exercises",
+          "exercises": [
+            { "name": "Kettlebell Power Cleans" },
+            { "name": "Kettlebell Goblet Squat" },
+            { "name": "Kettlebell Push Press" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wow5-020",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "CIRCUIT",
+        "workRestRatio": "2 min each",
+        "rounds": 4,
+        "notes": "All exercises are done unbroken"
+      },
+      "duration": "40 min",
+      "parts": [
+        {
+          "name": "Exercises",
+          "exercises": [
+            { "name": "Kettlebell Deadlift" },
+            { "name": "Kettlebell Power Clean & Press" },
+            { "name": "Kettlebell Walking Lunge" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wow5-021",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "CIRCUIT",
+        "workRestRatio": "2 min each",
+        "rounds": 4,
+        "notes": "All exercises are done unbroken"
+      },
+      "duration": "40 min",
+      "parts": [
+        {
+          "name": "Exercises",
+          "exercises": [
+            { "name": "Kettlebell Double Strict Press" },
+            { "name": "Kettlebell Double Row" },
+            { "name": "Kettlebell Farmer's Life" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wow5-022",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "FOR TIME",
+        "workRestRatio": "10 min each",
+        "notes": "1 arm switch per exercise (5 Min L/ 5 Min R). 60 Second Break between Exercises"
+      },
+      "duration": "30 min",
+      "parts": [
+        {
+          "name": "Exercises",
+          "exercises": [
+            { "name": "Kettlebell Clean & Jerk", "duration": "10 min" },
+            { "name": "Kettlebell Snatch", "duration": "10 min" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wow5-023",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "CIRCUIT",
+        "workRestRatio": "2 min",
+        "rounds": 1
+      },
+      "duration": "9 min",
+      "parts": [
+        {
+          "name": "Exercises",
+          "exercises": [
+            { "name": "Kettlebell Suitcase Deadlift" },
+            { "name": "Kettlebell Hang Clean & Rotational Press" },
+            { "name": "Kettlebell Snatch & Lunge" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wow5-024",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "CIRCUIT",
+        "workRestRatio": "2 min each",
+        "rounds": 4,
+        "notes": "All exercises are done unbroken"
+      },
+      "duration": "40 min",
+      "parts": [
+        {
+          "name": "Exercises",
+          "exercises": [
+            { "name": "Kettlebell Alt. Clean & Press" },
+            { "name": "Kettlebell Windmill" },
+            { "name": "Kettlebell Reverse Lunge" }
+          ]
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Hardstyle Swings", "reps": 10, "notes": "4 EMOM Sets" }
+        ]
+      }
+    },
+    {
+      "id": "wow5-025",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "CIRCUIT",
+        "workRestRatio": "2 min each",
+        "rounds": 4,
+        "notes": "All exercises are done unbroken"
+      },
+      "duration": "40 min",
+      "parts": [
+        {
+          "name": "Exercises",
+          "exercises": [
+            { "name": "Kettlebell Clean" },
+            { "name": "Kettlebell Jerk" },
+            { "name": "Kettlebell Goblet Squat" }
+          ]
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Hardstyle Swings", "reps": 10, "notes": "4 EMOM Sets" }
+        ]
+      }
+    },
+    {
+      "id": "wow5-026",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "CIRCUIT",
+        "workRestRatio": "2 min each",
+        "rounds": 4,
+        "notes": "All exercises are done unbroken"
+      },
+      "duration": "40 min",
+      "parts": [
+        {
+          "name": "Exercises",
+          "exercises": [
+            { "name": "Kettlebell Double Strict Press" },
+            { "name": "Kettlebell Double Row" },
+            { "name": "Kettlebell Farmer's Life" }
+          ]
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Hardstyle Swings", "reps": 10, "notes": "4 EMOM Sets" }
+        ]
+      }
+    },
+    {
+      "id": "wow5-027",
+      "title": "Workout",
+      "protocol": {
+        "type": "CIRCUIT",
+        "workRestRatio": "2 min each",
+        "rounds": 4,
+        "notes": "All exercises are done unbroken"
+      },
+      "duration": "40 min",
+      "warmup": [
+        { "name": "Mobility & Dynamic Warm Up", "duration": "6 min" }
+      ],
+      "parts": [
+        {
+          "name": "Exercises",
+          "exercises": [
+            { "name": "Kettlebell Hand To Hand Swing" },
+            { "name": "Kettlebell Jerk" },
+            { "name": "Kettlebell Turkish Get Up" }
+          ]
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Hardstyle Swings", "reps": 10, "notes": "4 EMOM Sets" }
+        ]
+      }
+    },
+    {
+      "id": "wow5-028",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "CIRCUIT",
+        "workRestRatio": "2 min each",
+        "rounds": 4,
+        "notes": "All exercises are done unbroken"
+      },
+      "duration": "40 min",
+      "parts": [
+        {
+          "name": "Exercises",
+          "exercises": [
+            { "name": "Kettlebell Thruster" },
+            { "name": "Kettlebell H2H Deadlift" },
+            { "name": "Kettlebell Double Handed Clean & Press" }
+          ]
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Hardstyle Swings", "reps": 10, "notes": "4 EMOM Sets" }
+        ]
+      }
+    },
+    {
+      "id": "wow5-029",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "CIRCUIT",
+        "workRestRatio": "2 min each",
+        "rounds": 4,
+        "notes": "All exercises are done unbroken"
+      },
+      "duration": "40 min",
+      "parts": [
+        {
+          "name": "Exercises",
+          "exercises": [
+            { "name": "Kettlebell H2H Swing" },
+            { "name": "Kettlebell Goblet Squat" },
+            { "name": "Kettlebell Clean & Jerk" }
+          ]
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Hardstyle Swings", "reps": 10, "notes": "4 EMOM Sets" }
+        ]
+      }
+    },
+    {
+      "id": "wow5-030",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "CIRCUIT",
+        "workRestRatio": "2 min each",
+        "rounds": 4,
+        "notes": "All exercises are done unbroken"
+      },
+      "duration": "40 min",
+      "warmup": [
+        { "name": "Mobility & Dynamic Warm Up", "duration": "6 min" }
+      ],
+      "parts": [
+        {
+          "name": "Exercises",
+          "exercises": [
+            { "name": "Kettlebell H2H Swing" },
+            { "name": "Kettlebell Snatch" },
+            { "name": "Kettlebell Turkish Get Up (Variation)" }
+          ]
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Hardstyle Swings", "reps": 10, "notes": "4 EMOM Sets" }
+        ]
+      }
+    },
+    {
+      "id": "wow5-031",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "CIRCUIT",
+        "workRestRatio": "2 min each",
+        "rounds": 4,
+        "notes": "All exercises are done unbroken"
+      },
+      "duration": "40 min",
+      "warmup": [
+        { "name": "Mobility & Dynamic Warm Up", "duration": "6 min" }
+      ],
+      "parts": [
+        {
+          "name": "Exercises",
+          "exercises": [
+            { "name": "Kettlebell Hybrid H2H Swing" },
+            { "name": "Kettlebell Clean & Jerk" },
+            { "name": "Kettlebell Goblet Squat" }
+          ]
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Hardstyle Swings", "reps": 10, "notes": "4 EMOM Sets" }
+        ]
+      }
+    },
+    {
+      "id": "wow5-032",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "CIRCUIT",
+        "workRestRatio": "2 min each",
+        "rounds": 4,
+        "notes": "All exercises are done unbroken"
+      },
+      "duration": "40 min",
+      "parts": [
+        {
+          "name": "Exercises",
+          "exercises": [
+            { "name": "Kettlebell Alt. Strict Press To Overhead Squat" },
+            { "name": "Kettlebell Ballistic Rows" },
+            { "name": "Kettlebell Turkish Get Up" }
+          ]
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Hardstyle Swings", "reps": 10, "notes": "4 EMOM Sets" }
+        ]
+      }
+    },
+    {
+      "id": "wow5-033",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "CIRCUIT",
+        "workRestRatio": "2 min each",
+        "rounds": 4,
+        "notes": "All exercises are done unbroken"
+      },
+      "duration": "40 min",
+      "parts": [
+        {
+          "name": "Exercises",
+          "exercises": [
+            { "name": "Kettlebell Jerk" },
+            { "name": "Kettlebell Hang Row" },
+            { "name": "Kettlebell Long Cycle" }
+          ]
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Hardstyle Swings", "reps": 10, "notes": "4 EMOM Sets" }
+        ]
+      }
+    },
+    {
+      "id": "wow5-034",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "CIRCUIT",
+        "workRestRatio": "2 min each",
+        "rounds": 4,
+        "notes": "All exercises are done unbroken"
+      },
+      "duration": "40 min",
+      "parts": [
+        {
+          "name": "Exercises",
+          "exercises": [
+            { "name": "Kettlebell Clean & Jerk" },
+            { "name": "Kettlebell Romanian Deadlift" },
+            { "name": "Kettlebell Snatch" }
+          ]
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Hardstyle Swings", "reps": 10, "notes": "4 EMOM Sets" }
+        ]
+      }
+    },
+    {
+      "id": "wow5-035",
+      "title": "Workout",
+      "protocol": {
+        "type": "CIRCUIT",
+        "workRestRatio": "2 min each",
+        "rounds": 4,
+        "notes": "All exercises are done unbroken"
+      },
+      "warmup": [
+        { "name": "Mobility & Dynamic Warm Up", "duration": "6 min" }
+      ],
+      "parts": [
+        {
+          "name": "Exercises",
+          "exercises": [
+            { "name": "Kettlebell Bell Touch Push Up" },
+            { "name": "Kettlebell Dead-Squat" },
+            { "name": "Kettlebell Snatch" }
+          ]
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Hardstyle Swings", "reps": 10, "notes": "4 EMOM Sets" }
+        ]
+      }
+    },
+    {
+      "id": "wow5-036",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "CIRCUIT",
+        "workRestRatio": "2 min each",
+        "rounds": 4,
+        "notes": "All exercises are done unbroken"
+      },
+      "parts": [
+        {
+          "name": "Exercises",
+          "exercises": [
+            { "name": "Kettlebell Hybrid Swing" },
+            { "name": "Kettlebell Overhead Squat" },
+            { "name": "Kettlebell Clean & Push Press" }
+          ]
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Hardstyle Swings", "reps": 10, "notes": "4 EMOM Sets" }
+        ]
+      }
+    },
+    {
+      "id": "wow5-037",
+      "title": "Workout",
+      "protocol": {
+        "type": "CIRCUIT",
+        "workRestRatio": "2 min each",
+        "rounds": 4,
+        "notes": "All exercises are done unbroken"
+      },
+      "parts": [
+        {
+          "name": "Exercises",
+          "exercises": [
+            { "name": "Kettlebell Hybrid Swing" },
+            { "name": "Kettlebell Strict Press" },
+            { "name": "Kettlebell Half Snatch" }
+          ]
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Hardstyle Swings", "reps": 10, "notes": "4 EMOM Sets" }
+        ]
+      }
+    },
+    {
+      "id": "wow5-038",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "FOR TIME",
+        "workRestRatio": "15 min each",
+        "notes": "Beginners: Multiple arm switches. Advanced: One arm switch only. 90 seconds break after each exercise"
+      },
+      "parts": [
+        {
+          "name": "Exercises",
+          "exercises": [
+            { "name": "Kettlebell Snatch", "duration": "15 min" },
+            { "name": "Kettlebell Clean & Jerk", "duration": "15 min" }
+          ]
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Hardstyle Swings", "reps": 10, "notes": "4 EMOM Sets" }
+        ]
+      }
+    },
+    {
+      "id": "wow5-039",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "EMOM + REPS"
+      },
+      "parts": [
+        {
+          "name": "Exercises",
+          "exercises": [
+            { "name": "Swing", "reps": 10, "notes": "10 sets" },
+            { "name": "Turkish Get Up", "reps": 5, "side": "per side", "notes": "1 set" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wow5-040",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "CIRCUIT",
+        "workRestRatio": "3 min each",
+        "rounds": 4,
+        "notes": "All exercises are done unbroken"
+      },
+      "parts": [
+        {
+          "name": "Exercises",
+          "exercises": [
+            { "name": "Kettlebell Hybrid Swing" },
+            { "name": "Kettlebell Turkish Get Up" }
+          ]
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Hardstyle Swings", "reps": 10, "notes": "4 EMOM Sets" }
+        ]
+      }
+    },
+    {
+      "id": "wow5-041",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "CIRCUIT",
+        "workRestRatio": "2 min each",
+        "rounds": 4,
+        "notes": "All exercises are done unbroken"
+      },
+      "parts": [
+        {
+          "name": "Exercises",
+          "exercises": [
+            { "name": "Kettlebell Goblet Squat" },
+            { "name": "Kettlebell Hang Clean" },
+            { "name": "Kettlebell Jerk" }
+          ]
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Hardstyle Swings", "reps": 10, "notes": "4 EMOM Sets" }
+        ]
+      }
+    },
+    {
+      "id": "wow5-042",
+      "title": "WORKOUT OF THE WEEK",
+      "protocol": {
+        "type": "CIRCUIT",
+        "workRestRatio": "2 min each",
+        "rounds": 3,
+        "notes": "All exercises are done unbroken"
+      },
+      "parts": [
+        {
+          "name": "Exercises",
+          "exercises": [
+            { "name": "Kettlebell Double Clean" },
+            { "name": "Kettlebell Deadlift" },
+            { "name": "Kettlebell Long Cycle" }
+          ]
+        }
+      ],
+      "finisher": {
+        "exercises": [
+          { "name": "Hardstyle Swings", "reps": 10, "notes": "4 EMOM Sets" }
+        ]
+      }
+    }
+  ]
+}
